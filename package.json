@@ -1,0 +1,11 @@
+{
+  "name": "comment-notify",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "notify": "node notify.mjs"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.0.0"
+  }
+}
